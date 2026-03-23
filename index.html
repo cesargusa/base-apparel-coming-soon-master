@@ -1,33 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
+  <link rel="stylesheet" href="style/style.css">
+
   <title>Frontend Mentor | Base Apparel coming soon page</title>
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
   <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
   </style>
 </head>
+
 <body>
+  <header class="container">
+    <div class="container-email" style="width: 60%;">
+      <div style="padding: 100px 200px;">
+        <nav>
+          <a href="/">
+            <img src="images/logo.svg" alt="logo-pagina">
+          </a>
+        </nav>
+        <section style="margin: 100px 0px;">
+          <h2>
+            We're
+          </h2>
+          <h3>
+            coming soon
+          </h3>
+          <div style="margin: 30px 0px">
+            <span>
+              Hello fellow shoppers! We're currently building our new fashion store.
+              Add your email below to stay up-to-date with announcements and our launch deals.
 
-  We're coming soon
+            </span>
+          </div>
 
-  Hello fellow shoppers! We're currently building our new fashion store. 
-  Add your email below to stay up-to-date with announcements and our launch deals.
+          <div>
+            <input id="input-email" style="border-radius: 20px; padding: 15px;" placeholder="Correo electronico" />
+            <button id="button-email" type="button" style="border-radius: 30px;padding: 13px 30px">
+              <img src="images/icon-arrow.svg" alt="button-submit-email" />
+            </button>
+          </div>
 
-  Email Address
-  
-  <footer>
-    <p class="attribution">
-      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-      Coded by <a href="#">Your Name Here</a>.
-    </p>
-  </footer>
+
+          </button>
+        </section>
+      </div>
+
+    </div>
+    <div style="width: 40%;">
+      <img src="images/hero-desktop.jpg" alt="image-hero-desktop" width="100%">
+
+    </div>
+
+  </header>
+
+
+
 </body>
+
 </html>
+
+<script src="script/main.js"></script>
